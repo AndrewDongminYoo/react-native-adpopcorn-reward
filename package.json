@@ -101,6 +101,7 @@
     "@eslint/config-array@npm:0.23.5/minimatch": "^11.0.1",
     "@jest/reporters@npm:30.5.2/glob": "^14.0.2",
     "@typescript-eslint/typescript-estree@npm:8.72.1/minimatch": "^11.0.1",
+    "babel-plugin-istanbul@npm:6.1.1/test-exclude": "^7.0.2",
     "eslint@npm:10.13.0/minimatch": "^11.0.1",
     "jest-config@npm:30.5.2/glob": "^14.0.2",
     "jest-runtime@npm:30.5.2/glob": "^14.0.2",
